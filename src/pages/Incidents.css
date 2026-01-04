@@ -1,0 +1,112 @@
+.incidents-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+
+.incidents-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-xl);
+    flex-wrap: wrap;
+}
+
+.incidents-title-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.page-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.page-subtitle {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+}
+
+/* Stats cards */
+.incidents-stats {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.incident-stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--space-md) var(--space-xl);
+    background: var(--bg-card);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-lg);
+    min-width: 100px;
+    transition: all var(--transition-fast);
+}
+
+.incident-stat-card:hover {
+    transform: translateY(-2px);
+}
+
+.incident-stat-card--danger {
+    border-left: 3px solid var(--accent-danger);
+}
+
+.incident-stat-card--danger .stat-value {
+    color: var(--accent-danger);
+}
+
+.incident-stat-card--warning {
+    border-left: 3px solid var(--accent-warning);
+}
+
+.incident-stat-card--warning .stat-value {
+    color: var(--accent-warning);
+}
+
+.incident-stat-card--success {
+    border-left: 3px solid var(--accent-primary);
+}
+
+.incident-stat-card--success .stat-value {
+    color: var(--accent-primary);
+}
+
+.stat-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+/* Content */
+.incidents-content {
+    padding: var(--space-xl);
+    border-radius: var(--radius-xl);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .incidents-header {
+        flex-direction: column;
+    }
+
+    .incidents-stats {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .incident-stat-card {
+        flex: 1;
+        min-width: 0;
+        padding: var(--space-md);
+    }
+}

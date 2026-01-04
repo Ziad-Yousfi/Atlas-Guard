@@ -1,0 +1,242 @@
+.rangers-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+}
+
+.rangers-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-xl);
+    flex-wrap: wrap;
+}
+
+.rangers-title-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.page-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.page-subtitle {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+}
+
+/* Summary */
+.rangers-summary {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--space-md) var(--space-xl);
+    background: var(--bg-card);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-lg);
+    min-width: 100px;
+}
+
+.summary-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.summary-item--available .summary-value {
+    color: var(--accent-primary);
+}
+
+.summary-item--mission .summary-value {
+    color: var(--accent-secondary);
+}
+
+.summary-item--off .summary-value {
+    color: var(--text-muted);
+}
+
+.summary-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+/* Grid */
+.rangers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: var(--space-lg);
+}
+
+/* Ranger card */
+.ranger-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    animation: fadeIn 0.4s ease forwards;
+    opacity: 0;
+    transition: all var(--transition-normal);
+}
+
+.ranger-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-accent);
+    box-shadow: var(--shadow-lg);
+}
+
+.ranger-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-lg);
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), transparent);
+    border-bottom: 1px solid var(--border-primary);
+}
+
+.ranger-card--on-mission .ranger-card__header {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), transparent);
+}
+
+.ranger-card--off-duty .ranger-card__header {
+    background: linear-gradient(135deg, rgba(107, 114, 128, 0.1), transparent);
+}
+
+.ranger-avatar {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
+    border-radius: 50%;
+    color: white;
+}
+
+.ranger-avatar svg {
+    width: 28px;
+    height: 28px;
+}
+
+.ranger-status {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-md);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-icon {
+    width: 14px;
+    height: 14px;
+}
+
+.ranger-status--available {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--accent-primary);
+}
+
+.ranger-status--on-mission {
+    background: rgba(59, 130, 246, 0.15);
+    color: var(--accent-secondary);
+}
+
+.ranger-status--off-duty {
+    background: rgba(107, 114, 128, 0.15);
+    color: var(--text-muted);
+}
+
+.ranger-card__body {
+    padding: var(--space-lg);
+}
+
+.ranger-name {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: var(--space-md);
+}
+
+.ranger-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.ranger-detail {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.ranger-detail svg {
+    color: var(--text-muted);
+}
+
+.ranger-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-md) var(--space-lg);
+    background: var(--bg-tertiary);
+    border-top: 1px solid var(--border-primary);
+}
+
+.missions-count {
+    display: flex;
+    flex-direction: column;
+}
+
+.missions-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent-primary);
+}
+
+.missions-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.contact-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--accent-primary);
+    border: none;
+    border-radius: var(--radius-md);
+    color: white;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.contact-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px var(--accent-primary-glow);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .rangers-header {
+        flex-direction: column;
+    }
+
+    .rangers-summary {
+        width: 100%;
+        justify-content: space-between;
+    }
+}

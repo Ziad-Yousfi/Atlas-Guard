@@ -1,0 +1,131 @@
+.incident-table-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+/* Filters */
+.incident-filters {
+    display: flex;
+    gap: var(--space-lg);
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    min-width: 200px;
+}
+
+.filter-label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.select-wrapper {
+    position: relative;
+}
+
+.select-wrapper .select {
+    padding-right: 40px;
+}
+
+/* Table specific styles */
+.incident-table {
+    min-width: 700px;
+}
+
+.incident-table tbody tr {
+    animation: fadeIn 0.3s ease forwards;
+    opacity: 0;
+}
+
+.alert-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.alert-title {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.alert-location {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+/* Ranger assignment */
+.ranger-select {
+    position: relative;
+}
+
+.ranger-assign-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-xs) var(--space-sm);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-primary);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.ranger-assign-btn:hover {
+    background: var(--bg-card-hover);
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.ranger-icon,
+.chevron-icon {
+    width: 14px;
+    height: 14px;
+}
+
+.chevron-icon {
+    margin-left: auto;
+    opacity: 0.5;
+}
+
+/* History button */
+.history-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-xs) var(--space-sm);
+    background: none;
+    border: none;
+    color: var(--accent-secondary);
+    font-size: 0.8125rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.history-btn:hover {
+    color: var(--accent-primary);
+}
+
+.history-icon {
+    width: 14px;
+    height: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .incident-filters {
+        flex-direction: column;
+    }
+
+    .filter-group {
+        min-width: 100%;
+    }
+}
