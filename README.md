@@ -1,3 +1,272 @@
+<!-- Language switcher -->
+<p align="right">
+  <a href="#english">English</a> | <a href="#français">Français</a>
+</p>
+
+<a id="english"></a>
+
+# 🛡️ Atlas Guard
+
+<div align="center">
+
+![Atlas Guard Banner](https://img.shields.io/badge/Atlas%20Guard-Intelligent%20Surveillance-10b981?style=for-the-badge&logo=shield&logoColor=white)
+
+**Intelligent surveillance platform for wildlife protection**
+
+[![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+
+[Features](#-features) •
+[Installation](#-installation) •
+[Technologies](#-technologies) •
+[Screenshots](#-screenshots) •
+[Architecture](#-architecture)
+
+</div>
+
+---
+
+## 📋 About
+
+**Atlas Guard** is a modern, real-time web surveillance platform built to protect wildlife—especially in **Toubkal National Park** in Morocco. The system enables monitoring animal populations, managing a drone fleet, coordinating ranger teams, and responding quickly to poaching incidents.
+
+### 🎯 Mission
+
+Protect endangered species such as the **Barbary sheep (Aoudad)**, the **Cuvier’s gazelle**, and other emblematic animals of the Moroccan Atlas through cutting-edge surveillance technology.
+
+---
+
+## ✨ Features
+
+### 📊 Main Dashboard
+- **Real-time statistics**: Species count, active drones, recent incidents
+- **Trend indicators**: Track population evolution over time
+- **Coverage area**: Visualization of the monitored surface
+
+### 🗺️ Interactive Map
+- **Real-time visualization** of drone positions
+- **Surveillance zones**: North, South, East, West with distinct statuses
+- **Species detection**: Pop-ups with identification and confidence level
+- **Timeline**: Map event history
+- **Zoom controls** and navigation
+
+### 🚁 Drone Management
+- **Live video feed** from each drone
+- **Battery status** and maintenance alerts
+- **Altitude and speed** in real time
+- **Accurate GPS positioning**
+
+### ⚠️ Incident Management
+- **Alert dashboard** with priorities (high, medium, low)
+- **Advanced filtering** by status and priority
+- **Assignment to rangers** for fast intervention
+- **Full incident history**
+
+### 👥 Ranger Management
+- **Detailed profiles**: assigned zones, schedules, contact
+- **Real-time statuses**: Available, On mission, Off duty
+- **Mission statistics** completed
+- **Direct communication** via radio
+
+### 📈 Activity Log
+- **Chronological history** of all actions
+- **Filters by type**: Detections, Alerts, Patrols, System
+- **Precise timestamps** for events
+- **Data export** (coming soon)
+
+---
+
+## 🚀 Installation
+
+### Prerequisites
+
+- **Node.js** version 18.0 or higher
+- **npm** version 9.0 or higher
+
+### Installation steps
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/your-username/atlas-guard.git
+
+# 2. Go to the project folder
+cd atlas-guard
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm run dev
+```
+
+The application will be available at: `http://localhost:5173`
+
+### Available scripts
+
+| Command | Description |
+|----------|-------------|
+| `npm run dev` | Start the development server |
+| `npm run build` | Generate the production build |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Check code with ESLint |
+
+---
+
+## 🛠️ Technologies
+
+<div align="center">
+
+| Frontend | Build | Tools |
+|----------|-------|--------|
+| ![React](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=white) | ![Vite](https://img.shields.io/badge/Vite-7.2-646CFF?style=for-the-badge&logo=vite&logoColor=white) | ![ESLint](https://img.shields.io/badge/ESLint-9.39-4B32C3?style=for-the-badge&logo=eslint&logoColor=white) |
+| ![React Router](https://img.shields.io/badge/Router-7.11-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white) | | ![Lucide](https://img.shields.io/badge/Lucide-Icons-F56565?style=for-the-badge) |
+
+</div>
+
+### Detailed tech stack
+
+- **React 19.2** — UI framework with the latest features
+- **React Router DOM 7.11** — SPA routing
+- **Vite 7.2** — ultra-fast bundler for development
+- **Lucide React** — modern and lightweight icon library
+- **Vanilla CSS** — custom styles without a framework
+- **Google Fonts (Inter)** — modern, readable typography
+
+---
+
+## 🎨 Screenshots
+
+### Dashboard
+> Main view with statistics, interactive map, and drone feeds
+
+### Real-time map
+> Visualization of zones, drone positions, and wildlife detections
+
+### Incident management
+> Filterable alert table with ranger assignment
+
+### Ranger team
+> Profile cards with statuses and contact info
+
+---
+
+## 📁 Architecture
+
+```text
+atlas-guard/
+├── public/
+│   └── shield.svg          # Favicon
+├── src/
+│   ├── assets/             # Static assets
+│   ├── components/         # Reusable components
+│   │   ├── DroneCard/      # Drone card
+│   │   ├── Header/         # Page header
+│   │   ├── IncidentTable/  # Incidents table
+│   │   ├── MapView/        # Interactive map view
+│   │   ├── Sidebar/        # Navigation sidebar
+│   │   └── StatsCard/      # Stats card
+│   ├── context/            # React contexts
+│   ├── data/
+│   │   └── mockData.js     # Demo data
+│   ├── pages/              # App pages
+│   │   ├── Activity/       # Activity log
+│   │   ├── Dashboard/      # Dashboard
+│   │   ├── Incidents/      # Incident management
+│   │   ├── Rangers/        # Ranger management
+│   │   └── RealTimeMap/    # Real-time map
+│   ├── App.jsx             # Root component
+│   ├── App.css             # Global styles
+│   ├── index.css           # CSS variables and reset
+│   └── main.jsx            # Entry point
+├── index.html              # Main HTML page
+├── vite.config.js          # Vite configuration
+└── package.json            # Dependencies and scripts
+```
+
+---
+
+## 🎨 Design System
+
+### Color palette
+
+| Color | Hex | Usage |
+|---------|-----|-------|
+| 🟢 Primary | `#10b981` | Active elements, success |
+| 🔵 Info | `#3b82f6` | Information, links |
+| 🟠 Warning | `#f59e0b` | Medium alerts |
+| 🔴 Danger | `#ef4444` | Critical alerts |
+| ⚫ Dark | `#0f172a` | Backgrounds |
+
+### Typography
+
+- **Main font**: Inter (Google Fonts)
+- **Weights used**: 300, 400, 500, 600, 700, 800
+
+---
+
+## 🦌 Monitored Species
+
+| Species | IUCN status | Estimated population |
+|--------|-------------|----------------------|
+| Barbary sheep (Aoudad) | Vulnerable | ~45 individuals |
+| Cuvier’s gazelle | Endangered | ~23 individuals |
+| Striped hyena | Near Threatened | ~8 individuals |
+| Red fox | Least Concern | ~15 individuals |
+| Golden eagle | Least Concern | ~4 individuals |
+
+---
+
+## 🗺️ Coverage Area
+
+**Toubkal National Park**
+- 📍 Coordinates: 31.0589° N, 7.9176° W
+- 📐 Monitored area: 2,450 km²
+- 🗺️ Zones: North, South, East, West
+
+---
+
+## 🔮 Roadmap
+
+- [ ] **Real API integration** for drone data
+- [ ] **Authentication** with role-based access control
+- [ ] **Push notifications** for critical alerts
+- [ ] **Offline mode** with synchronization
+- [ ] **Mobile app** (React Native)
+- [ ] **Artificial Intelligence** for automatic detection
+- [ ] **Report export** (PDF/Excel)
+- [ ] **Map integration** (Mapbox/Leaflet)
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Here’s how to help:
+
+1. **Fork** the project
+2. Create your branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add: AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a **Pull Request**
+
+---
+
+## 📝 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👨‍💻 Author
+
+Built with ❤️ for the protection of Moroccan wildlife.
+
+---
+
+---
+
+<a id="français"></a>
+
 # 🛡️ Atlas Guard
 
 <div align="center">
@@ -11,10 +280,10 @@
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 [Fonctionnalités](#-fonctionnalités) •
-[Installation](#-installation) •
-[Technologies](#-technologies) •
+[Installation](#-installation-1) •
+[Technologies](#-technologies-1) •
 [Captures d'écran](#-captures-décran) •
-[Architecture](#-architecture)
+[Architecture](#-architecture-1)
 
 </div>
 
@@ -146,7 +415,7 @@ L'application sera accessible à l'adresse : `http://localhost:5173`
 
 ## 📁 Architecture
 
-```
+```text
 atlas-guard/
 ├── public/
 │   └── shield.svg          # Favicon
@@ -255,9 +524,3 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 Développé avec ❤️ pour la protection de la faune sauvage marocaine.
 
 ---
-
-<div align="center">
-
-**[⬆ Retour en haut](#️-atlas-guard)**
-
-</div>
