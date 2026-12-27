@@ -11,14 +11,14 @@
 
 <img src="public/shield.svg" alt="Logo" width="140" />
 
-![Atlas Guard Banner](https://img.shields.io/badge/Atlas%20Guard-Intelligent%20Surveillance-10b981?style=for-the-badge&logo=shield&logoColor=white)
+![Atlas Guard Banner](assets/badges/atlas-guard-intelligent-surveillance.svg)
 
 **Intelligent surveillance platform for wildlife protection**
 
-[![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
-[![React Router](https://img.shields.io/badge/React%20Router-7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)](https://reactrouter.com/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![React](assets/badges/react-19.2.0.svg)](https://reactjs.org/)
+[![Vite](assets/badges/vite-7.2.4.svg)](https://vitejs.dev/)
+[![React Router](assets/badges/react-router-7.svg)](https://reactrouter.com/)
+[![License](assets/badges/license-mit.svg)](LICENSE)
 
 [Features](#-features) •
 [Installation](#-installation) •
@@ -122,8 +122,8 @@ The application will be available at: `http://localhost:5173`
 
 | Frontend | Build | Tools |
 |----------|-------|--------|
-| ![React](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=white) | ![Vite](https://img.shields.io/badge/Vite-7.2-646CFF?style=for-the-badge&logo=vite&logoColor=white) | ![ESLint](https://img.shields.io/badge/ESLint-9.39-4B32C3?style=for-the-badge&logo=eslint&logoColor=white) |
-| ![React Router](https://img.shields.io/badge/Router-7.11-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white) | | ![Lucide](https://img.shields.io/badge/Lucide-Icons-F56565?style=for-the-badge) |
+| ![React](assets/badges/react-19.2.svg) | ![Vite](assets/badges/vite-7.2.svg) | ![ESLint](assets/badges/eslint-9.39.svg) |
+| ![React Router](assets/badges/router-7.11.svg) | | ![Lucide](assets/badges/lucide-icons.svg) |
 
 </div>
 
@@ -276,14 +276,14 @@ Built with ❤️ for the protection of Moroccan wildlife.
 
 <img src="public/shield.svg" alt="Logo" width="140" />
 
-![Atlas Guard Banner](https://img.shields.io/badge/Atlas%20Guard-Surveillance%20Intelligente-10b981?style=for-the-badge&logo=shield&logoColor=white)
+![Atlas Guard Banner](assets/badges/atlas-guard-surveillance-intelligente.svg)
 
 **Plateforme de surveillance intelligente pour la protection de la faune sauvage**
 
-[![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react)](https://reactjs.org/)
-[![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
-[![React Router](https://img.shields.io/badge/React%20Router-7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)](https://reactrouter.com/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![React](assets/badges/react-19.2.0.svg)](https://reactjs.org/)
+[![Vite](assets/badges/vite-7.2.4.svg)](https://vitejs.dev/)
+[![React Router](assets/badges/react-router-7.svg)](https://reactrouter.com/)
+[![License](assets/badges/license-mit.svg)](LICENSE)
 
 [Fonctionnalités](#-fonctionnalités) •
 [Installation](#-installation-1) •
@@ -387,8 +387,8 @@ L'application sera accessible à l'adresse : `http://localhost:5173`
 
 | Frontend | Build | Outils |
 |----------|-------|--------|
-| ![React](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=white) | ![Vite](https://img.shields.io/badge/Vite-7.2-646CFF?style=for-the-badge&logo=vite&logoColor=white) | ![ESLint](https://img.shields.io/badge/ESLint-9.39-4B32C3?style=for-the-badge&logo=eslint&logoColor=white) |
-| ![React Router](https://img.shields.io/badge/Router-7.11-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white) | | ![Lucide](https://img.shields.io/badge/Lucide-Icons-F56565?style=for-the-badge) |
+| ![React](assets/badges/react-19.2.svg) | ![Vite](assets/badges/vite-7.2.svg) | ![ESLint](assets/badges/eslint-9.39.svg) |
+| ![React Router](assets/badges/router-7.11.svg) | | ![Lucide](assets/badges/lucide-icons.svg) |
 
 </div>
 
