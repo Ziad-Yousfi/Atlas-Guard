@@ -9,12 +9,15 @@
 
 <div align="center">
 
+<img src="public/shield.svg" alt="Logo" width="140" />
+
 ![Atlas Guard Banner](https://img.shields.io/badge/Atlas%20Guard-Intelligent%20Surveillance-10b981?style=for-the-badge&logo=shield&logoColor=white)
 
 **Intelligent surveillance platform for wildlife protection**
 
 [![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
+[![React Router](https://img.shields.io/badge/React%20Router-7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)](https://reactrouter.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 [Features](#-features) •
@@ -271,12 +274,15 @@ Built with ❤️ for the protection of Moroccan wildlife.
 
 <div align="center">
 
+<img src="public/shield.svg" alt="Logo" width="140" />
+
 ![Atlas Guard Banner](https://img.shields.io/badge/Atlas%20Guard-Surveillance%20Intelligente-10b981?style=for-the-badge&logo=shield&logoColor=white)
 
 **Plateforme de surveillance intelligente pour la protection de la faune sauvage**
 
 [![React](https://img.shields.io/badge/React-19.2.0-61DAFB?style=flat-square&logo=react)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-7.2.4-646CFF?style=flat-square&logo=vite)](https://vitejs.dev/)
+[![React Router](https://img.shields.io/badge/React%20Router-7-CA4245?style=flat-square&logo=reactrouter&logoColor=white)](https://reactrouter.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 [Fonctionnalités](#-fonctionnalités) •
